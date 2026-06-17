@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.DS_Store
+
+# ChampSim build/runtime products live inside the submodule checkout.
+third_party/ChampSim/.csconfig/
+third_party/ChampSim/bin/
+third_party/ChampSim/vcpkg/buildtrees/
+third_party/ChampSim/vcpkg/downloads/
+third_party/ChampSim/vcpkg/packages/
+third_party/ChampSim/vcpkg_installed/

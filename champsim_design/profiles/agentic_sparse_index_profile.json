@@ -1,0 +1,10 @@
+{
+  "description": "Early tool-call PGO artifact for the sparse-index ChampSim workload.",
+  "entries": [
+    {
+      "degree": 8,
+      "delta_lines": 4,
+      "ip": "0x400100"
+    }
+  ]
+}

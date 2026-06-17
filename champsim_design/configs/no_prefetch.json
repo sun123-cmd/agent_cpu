@@ -1,0 +1,15 @@
+{
+  "executable_name": "champsim_no_prefetch",
+  "num_cores": 1,
+  "block_size": 64,
+  "L1D": {
+    "prefetcher": "no"
+  },
+  "L2C": {
+    "prefetcher": "no"
+  },
+  "LLC": {
+    "prefetcher": "no",
+    "replacement": "lru"
+  }
+}

@@ -1,0 +1,684 @@
+{
+  "provenance": {
+    "champsim_revision": "51588e1d6f97875fe8de1a3621d28668bff83fcf",
+    "generated_profile_header_sha256": "d02bf23c6c5e1007bec53398852906c1900b6667964fb8be4c30126432c66ae4",
+    "profile_sha256": "f4fb14503c76a3c490c5d65e1acbc2a118238096586cb4aab69ceec30104e1e1",
+    "runner_sha256": "27dc9886259747bd1d678d91bf4b7cd6406f7c8b735968160ef62ff9b31c65e9",
+    "trace_generator_sha256": "4374ecb815f90a6c0ba8b8ff7258cd5102d56ace0437e00def0859ff34a256b5",
+    "trace_sha256": "1a9792360916929b6967f85e7f3784c263198477784aba5d8a52f33c16e208bd"
+  },
+  "results": {
+    "agent_pgo_delta_l1d": {
+      "binary_sha256": "f3156c2b322fd106de09bf07c5fb7f10f046b77f201a26029114312b4e5a6d96",
+      "config_sha256": "57874e1e9c305da8f1075b1a15a17f4a6079779e9a5f662f59e80e6834d1abb8",
+      "cycles": 2279718,
+      "improvement_percent_vs_no_prefetch": 149.5449374288965,
+      "instructions": 100001,
+      "ipc": 0.04387,
+      "prefetch": {
+        "LLC": {
+          "access": {
+            "access": 26681,
+            "hit": 0,
+            "miss": 26681,
+            "miss_merge": 0
+          },
+          "requests": {
+            "issued": 0,
+            "requested": 0,
+            "useful": 0,
+            "useless": 0
+          }
+        },
+        "cpu0_DTLB": {
+          "access": {
+            "access": 0,
+            "hit": 0,
+            "miss": 0,
+            "miss_merge": 0
+          },
+          "requests": {
+            "issued": 0,
+            "requested": 0,
+            "useful": 0,
+            "useless": 0
+          }
+        },
+        "cpu0_ITLB": {
+          "access": {
+            "access": 0,
+            "hit": 0,
+            "miss": 0,
+            "miss_merge": 0
+          },
+          "requests": {
+            "issued": 0,
+            "requested": 0,
+            "useful": 0,
+            "useless": 0
+          }
+        },
+        "cpu0_L1D": {
+          "access": {
+            "access": 127037,
+            "hit": 32159,
+            "miss": 94878,
+            "miss_merge": 68196
+          },
+          "requests": {
+            "issued": 127029,
+            "requested": 148623,
+            "useful": 26674,
+            "useless": 0
+          }
+        },
+        "cpu0_L1I": {
+          "access": {
+            "access": 0,
+            "hit": 0,
+            "miss": 0,
+            "miss_merge": 0
+          },
+          "requests": {
+            "issued": 0,
+            "requested": 0,
+            "useful": 0,
+            "useless": 0
+          }
+        },
+        "cpu0_L2C": {
+          "access": {
+            "access": 26682,
+            "hit": 0,
+            "miss": 26682,
+            "miss_merge": 0
+          },
+          "requests": {
+            "issued": 0,
+            "requested": 0,
+            "useful": 0,
+            "useless": 0
+          }
+        },
+        "cpu0_STLB": {
+          "access": {
+            "access": 0,
+            "hit": 0,
+            "miss": 0,
+            "miss_merge": 0
+          },
+          "requests": {
+            "issued": 0,
+            "requested": 0,
+            "useful": 0,
+            "useless": 0
+          }
+        }
+      },
+      "raw_output": "/Users/sun/Documents/agent cpu/champsim_design/results/agent_pgo_delta_l1d.out",
+      "speedup_vs_no_prefetch": 2.495449374288965
+    },
+    "agent_pgo_delta_l2": {
+      "binary_sha256": "431c5c09cfef6f310f3274991e4559d4c70349303463eff32b39b28fd18c8b2b",
+      "config_sha256": "d95d314e11865695d76ab9e28bb255dc0cfc12947b361fc1aa42312b22b7aff6",
+      "cycles": 2239898,
+      "improvement_percent_vs_no_prefetch": 153.98179749715587,
+      "instructions": 100001,
+      "ipc": 0.04465,
+      "prefetch": {
+        "LLC": {
+          "access": {
+            "access": 26718,
+            "hit": 0,
+            "miss": 26718,
+            "miss_merge": 0
+          },
+          "requests": {
+            "issued": 0,
+            "requested": 0,
+            "useful": 0,
+            "useless": 0
+          }
+        },
+        "cpu0_DTLB": {
+          "access": {
+            "access": 0,
+            "hit": 0,
+            "miss": 0,
+            "miss_merge": 0
+          },
+          "requests": {
+            "issued": 0,
+            "requested": 0,
+            "useful": 0,
+            "useless": 0
+          }
+        },
+        "cpu0_ITLB": {
+          "access": {
+            "access": 0,
+            "hit": 0,
+            "miss": 0,
+            "miss_merge": 0
+          },
+          "requests": {
+            "issued": 0,
+            "requested": 0,
+            "useful": 0,
+            "useless": 0
+          }
+        },
+        "cpu0_L1D": {
+          "access": {
+            "access": 0,
+            "hit": 0,
+            "miss": 0,
+            "miss_merge": 0
+          },
+          "requests": {
+            "issued": 0,
+            "requested": 0,
+            "useful": 0,
+            "useless": 0
+          }
+        },
+        "cpu0_L1I": {
+          "access": {
+            "access": 0,
+            "hit": 0,
+            "miss": 0,
+            "miss_merge": 0
+          },
+          "requests": {
+            "issued": 0,
+            "requested": 0,
+            "useful": 0,
+            "useless": 0
+          }
+        },
+        "cpu0_L2C": {
+          "access": {
+            "access": 156191,
+            "hit": 35337,
+            "miss": 120854,
+            "miss_merge": 94136
+          },
+          "requests": {
+            "issued": 156195,
+            "requested": 156195,
+            "useful": 26715,
+            "useless": 0
+          }
+        },
+        "cpu0_STLB": {
+          "access": {
+            "access": 0,
+            "hit": 0,
+            "miss": 0,
+            "miss_merge": 0
+          },
+          "requests": {
+            "issued": 0,
+            "requested": 0,
+            "useful": 0,
+            "useless": 0
+          }
+        }
+      },
+      "raw_output": "/Users/sun/Documents/agent cpu/champsim_design/results/agent_pgo_delta_l2.out",
+      "speedup_vs_no_prefetch": 2.539817974971559
+    },
+    "agent_pgo_profile_delta_l2": {
+      "binary_sha256": "08b3d6739b19a4b4c50d1daeae2915253f5acae91395eb74430a44327fc1de7b",
+      "config_sha256": "e1b1a6427907a925ca29c06b060607aaeb3c0a87f3878341bca0c1d570d28349",
+      "cycles": 1429291,
+      "improvement_percent_vs_no_prefetch": 298.0091012514221,
+      "instructions": 100001,
+      "ipc": 0.06997,
+      "prefetch": {
+        "LLC": {
+          "access": {
+            "access": 30827,
+            "hit": 0,
+            "miss": 30827,
+            "miss_merge": 0
+          },
+          "requests": {
+            "issued": 0,
+            "requested": 0,
+            "useful": 0,
+            "useless": 0
+          }
+        },
+        "cpu0_DTLB": {
+          "access": {
+            "access": 0,
+            "hit": 0,
+            "miss": 0,
+            "miss_merge": 0
+          },
+          "requests": {
+            "issued": 0,
+            "requested": 0,
+            "useful": 0,
+            "useless": 0
+          }
+        },
+        "cpu0_ITLB": {
+          "access": {
+            "access": 0,
+            "hit": 0,
+            "miss": 0,
+            "miss_merge": 0
+          },
+          "requests": {
+            "issued": 0,
+            "requested": 0,
+            "useful": 0,
+            "useless": 0
+          }
+        },
+        "cpu0_L1D": {
+          "access": {
+            "access": 0,
+            "hit": 0,
+            "miss": 0,
+            "miss_merge": 0
+          },
+          "requests": {
+            "issued": 0,
+            "requested": 0,
+            "useful": 0,
+            "useless": 0
+          }
+        },
+        "cpu0_L1I": {
+          "access": {
+            "access": 0,
+            "hit": 0,
+            "miss": 0,
+            "miss_merge": 0
+          },
+          "requests": {
+            "issued": 0,
+            "requested": 0,
+            "useful": 0,
+            "useless": 0
+          }
+        },
+        "cpu0_L2C": {
+          "access": {
+            "access": 189092,
+            "hit": 27094,
+            "miss": 161998,
+            "miss_merge": 131171
+          },
+          "requests": {
+            "issued": 189096,
+            "requested": 189096,
+            "useful": 30824,
+            "useless": 0
+          }
+        },
+        "cpu0_STLB": {
+          "access": {
+            "access": 0,
+            "hit": 0,
+            "miss": 0,
+            "miss_merge": 0
+          },
+          "requests": {
+            "issued": 0,
+            "requested": 0,
+            "useful": 0,
+            "useless": 0
+          }
+        }
+      },
+      "raw_output": "/Users/sun/Documents/agent cpu/champsim_design/results/agent_pgo_profile_delta_l2.out",
+      "speedup_vs_no_prefetch": 3.9800910125142215
+    },
+    "ip_stride_l2": {
+      "binary_sha256": "ae4420fc697e1ba30ab5999170dd69c5d48bea5e8cd4c968963fd679bf53225d",
+      "config_sha256": "66bad394aa1beb821ec51ba9a4d01b2a6f467e47995d69fe77e901ddee3031bb",
+      "cycles": 2756352,
+      "improvement_percent_vs_no_prefetch": 106.37087599544941,
+      "instructions": 100001,
+      "ipc": 0.03628,
+      "prefetch": {
+        "LLC": {
+          "access": {
+            "access": 26700,
+            "hit": 0,
+            "miss": 26700,
+            "miss_merge": 0
+          },
+          "requests": {
+            "issued": 0,
+            "requested": 0,
+            "useful": 0,
+            "useless": 0
+          }
+        },
+        "cpu0_DTLB": {
+          "access": {
+            "access": 0,
+            "hit": 0,
+            "miss": 0,
+            "miss_merge": 0
+          },
+          "requests": {
+            "issued": 0,
+            "requested": 0,
+            "useful": 0,
+            "useless": 0
+          }
+        },
+        "cpu0_ITLB": {
+          "access": {
+            "access": 0,
+            "hit": 0,
+            "miss": 0,
+            "miss_merge": 0
+          },
+          "requests": {
+            "issued": 0,
+            "requested": 0,
+            "useful": 0,
+            "useless": 0
+          }
+        },
+        "cpu0_L1D": {
+          "access": {
+            "access": 0,
+            "hit": 0,
+            "miss": 0,
+            "miss_merge": 0
+          },
+          "requests": {
+            "issued": 0,
+            "requested": 0,
+            "useful": 0,
+            "useless": 0
+          }
+        },
+        "cpu0_L1I": {
+          "access": {
+            "access": 0,
+            "hit": 0,
+            "miss": 0,
+            "miss_merge": 0
+          },
+          "requests": {
+            "issued": 0,
+            "requested": 0,
+            "useful": 0,
+            "useless": 0
+          }
+        },
+        "cpu0_L2C": {
+          "access": {
+            "access": 74010,
+            "hit": 8126,
+            "miss": 65884,
+            "miss_merge": 39183
+          },
+          "requests": {
+            "issued": 74010,
+            "requested": 74010,
+            "useful": 26698,
+            "useless": 0
+          }
+        },
+        "cpu0_STLB": {
+          "access": {
+            "access": 0,
+            "hit": 0,
+            "miss": 0,
+            "miss_merge": 0
+          },
+          "requests": {
+            "issued": 0,
+            "requested": 0,
+            "useful": 0,
+            "useless": 0
+          }
+        }
+      },
+      "raw_output": "/Users/sun/Documents/agent cpu/champsim_design/results/ip_stride_l2.out",
+      "speedup_vs_no_prefetch": 2.063708759954494
+    },
+    "next_line_l2": {
+      "binary_sha256": "5ca0cac92a4c139705a7477fb626a9ef1a8007bca56807f8ede443896b9dc24a",
+      "config_sha256": "d3442da37a4f8229d9dc55908c37e4063eb42cf70a9a8409036665e1d3a4e773",
+      "cycles": 6031508,
+      "improvement_percent_vs_no_prefetch": -5.688282138794065,
+      "instructions": 100001,
+      "ipc": 0.01658,
+      "prefetch": {
+        "LLC": {
+          "access": {
+            "access": 32915,
+            "hit": 0,
+            "miss": 32915,
+            "miss_merge": 0
+          },
+          "requests": {
+            "issued": 0,
+            "requested": 0,
+            "useful": 0,
+            "useless": 0
+          }
+        },
+        "cpu0_DTLB": {
+          "access": {
+            "access": 0,
+            "hit": 0,
+            "miss": 0,
+            "miss_merge": 0
+          },
+          "requests": {
+            "issued": 0,
+            "requested": 0,
+            "useful": 0,
+            "useless": 0
+          }
+        },
+        "cpu0_ITLB": {
+          "access": {
+            "access": 0,
+            "hit": 0,
+            "miss": 0,
+            "miss_merge": 0
+          },
+          "requests": {
+            "issued": 0,
+            "requested": 0,
+            "useful": 0,
+            "useless": 0
+          }
+        },
+        "cpu0_L1D": {
+          "access": {
+            "access": 0,
+            "hit": 0,
+            "miss": 0,
+            "miss_merge": 0
+          },
+          "requests": {
+            "issued": 0,
+            "requested": 0,
+            "useful": 0,
+            "useless": 0
+          }
+        },
+        "cpu0_L1I": {
+          "access": {
+            "access": 0,
+            "hit": 0,
+            "miss": 0,
+            "miss_merge": 0
+          },
+          "requests": {
+            "issued": 0,
+            "requested": 0,
+            "useful": 0,
+            "useless": 0
+          }
+        },
+        "cpu0_L2C": {
+          "access": {
+            "access": 32914,
+            "hit": 0,
+            "miss": 32914,
+            "miss_merge": 0
+          },
+          "requests": {
+            "issued": 32913,
+            "requested": 32913,
+            "useful": 0,
+            "useless": 32920
+          }
+        },
+        "cpu0_STLB": {
+          "access": {
+            "access": 0,
+            "hit": 0,
+            "miss": 0,
+            "miss_merge": 0
+          },
+          "requests": {
+            "issued": 0,
+            "requested": 0,
+            "useful": 0,
+            "useless": 0
+          }
+        }
+      },
+      "raw_output": "/Users/sun/Documents/agent cpu/champsim_design/results/next_line_l2.out",
+      "speedup_vs_no_prefetch": 0.9431171786120593
+    },
+    "no_prefetch": {
+      "binary_sha256": "42747ae3ac4c0739547b3370b0c513142e1d2d7dacb87d30236b5d146c352e4d",
+      "config_sha256": "ad9e92a51ab87746def7965f035c8a7541423988b5d1bb2f099df1d2b446e8b2",
+      "cycles": 5689448,
+      "improvement_percent_vs_no_prefetch": 0.0,
+      "instructions": 100001,
+      "ipc": 0.01758,
+      "prefetch": {
+        "LLC": {
+          "access": {
+            "access": 0,
+            "hit": 0,
+            "miss": 0,
+            "miss_merge": 0
+          },
+          "requests": {
+            "issued": 0,
+            "requested": 0,
+            "useful": 0,
+            "useless": 0
+          }
+        },
+        "cpu0_DTLB": {
+          "access": {
+            "access": 0,
+            "hit": 0,
+            "miss": 0,
+            "miss_merge": 0
+          },
+          "requests": {
+            "issued": 0,
+            "requested": 0,
+            "useful": 0,
+            "useless": 0
+          }
+        },
+        "cpu0_ITLB": {
+          "access": {
+            "access": 0,
+            "hit": 0,
+            "miss": 0,
+            "miss_merge": 0
+          },
+          "requests": {
+            "issued": 0,
+            "requested": 0,
+            "useful": 0,
+            "useless": 0
+          }
+        },
+        "cpu0_L1D": {
+          "access": {
+            "access": 0,
+            "hit": 0,
+            "miss": 0,
+            "miss_merge": 0
+          },
+          "requests": {
+            "issued": 0,
+            "requested": 0,
+            "useful": 0,
+            "useless": 0
+          }
+        },
+        "cpu0_L1I": {
+          "access": {
+            "access": 0,
+            "hit": 0,
+            "miss": 0,
+            "miss_merge": 0
+          },
+          "requests": {
+            "issued": 0,
+            "requested": 0,
+            "useful": 0,
+            "useless": 0
+          }
+        },
+        "cpu0_L2C": {
+          "access": {
+            "access": 0,
+            "hit": 0,
+            "miss": 0,
+            "miss_merge": 0
+          },
+          "requests": {
+            "issued": 0,
+            "requested": 0,
+            "useful": 0,
+            "useless": 0
+          }
+        },
+        "cpu0_STLB": {
+          "access": {
+            "access": 0,
+            "hit": 0,
+            "miss": 0,
+            "miss_merge": 0
+          },
+          "requests": {
+            "issued": 0,
+            "requested": 0,
+            "useful": 0,
+            "useless": 0
+          }
+        }
+      },
+      "raw_output": "/Users/sun/Documents/agent cpu/champsim_design/results/no_prefetch.out",
+      "speedup_vs_no_prefetch": 1.0
+    }
+  },
+  "simulation_instructions": 100000,
+  "trace": "/Users/sun/Documents/agent cpu/champsim_design/traces/agentic_sparse_index.champsimtrace",
+  "trace_records": 124160,
+  "warmup_instructions": 20000,
+  "workload": {
+    "base_address": "0x10000000",
+    "compute_per_load": 2,
+    "dependent_loads": true,
+    "loads_per_call": 256,
+    "stride_lines": 4,
+    "tool_calls": 160
+  }
+}

@@ -1,0 +1,22 @@
+diff --git a/Makefile b/Makefile
+index 6aae9c9..5ef4210 100644
+--- a/Makefile
++++ b/Makefile
+@@ -15,7 +15,7 @@ override PREFETCH_ROOT += $(addsuffix /prefetcher,$(MODULE_ROOT))
+ override REPLACEMENT_ROOT += $(addsuffix /replacement,$(MODULE_ROOT))
+ 
+ # vcpkg integration
+-TRIPLET_DIR = $(patsubst %/,%,$(firstword $(filter-out $(ROOT_DIR)/vcpkg_installed/vcpkg/, $(wildcard $(ROOT_DIR)/vcpkg_installed/*/))))
++TRIPLET_DIR = $(shell python3 -c 'from pathlib import Path; esc=lambda p: str(p.resolve()).replace(" ", "\\ "); base=Path("vcpkg_installed"); matches=[p for p in base.iterdir() if p.is_dir() and p.name != "vcpkg"]; print(esc(matches[0]) if matches else "")')
+ override CPPFLAGS += -I$(OBJ_ROOT)
+ override LDFLAGS  += -L$(TRIPLET_DIR)/lib -L$(TRIPLET_DIR)/lib/manual-link
+ override LDLIBS   += -lCLI11 -llzma -lz -lbz2 -lfmt
+@@ -115,7 +115,7 @@ configclean: clean compile_commands_clean
+ reverse = $(if $(wordlist 2,2,$(1)),$(call reverse,$(call tail,$1)) $(firstword $(1)),$(1))
+ 
+ absolute.options:
+-	@echo "-I$(realpath inc) -isystem $(realpath $(TRIPLET_DIR)/include)" > $@
++	@python3 -c 'from pathlib import Path; esc=lambda p: str(Path(p).resolve()).replace(" ", "\\ "); base=Path("vcpkg_installed"); matches=[p for p in base.iterdir() if p.is_dir() and p.name != "vcpkg"]; include=matches[0] / "include"; print("-I{} -isystem {}".format(esc("inc"), esc(include)))' > $@
+ 
+ attach_options = $(call reverse, $(addprefix @,$(filter %.options, $^)))
+ 

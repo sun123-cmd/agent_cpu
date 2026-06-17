@@ -1,0 +1,3 @@
+[submodule "third_party/ChampSim"]
+	path = third_party/ChampSim
+	url = https://github.com/ChampSim/ChampSim.git
